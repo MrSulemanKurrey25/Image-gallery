@@ -22,7 +22,7 @@ A clean, responsive, and lightweight Image Gallery web application built to show
 
 ---
 
-## 🌍 Live Demo https://new-image-gallery.netlify.app/
+## 🌍 Live Demo https://mrsulemankurrey25.github.io/Image-gallery/
 
 ---
 
